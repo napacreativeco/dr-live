@@ -723,6 +723,9 @@ section.section header.section--header a.view-more:hover {
         line-height: 0.9;
         padding-bottom: 8px;
     }
+    section.section header.section--header a.view-more {
+        text-align: right;
+    }
 }
 
 @-webkit-keyframes popUp {
