@@ -721,6 +721,7 @@ section.section header.section--header a.view-more:hover {
     }
     section.section header.section--header h2.title {
         line-height: 0.9;
+        padding-bottom: 8px;
     }
 }
 
