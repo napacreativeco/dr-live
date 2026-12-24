@@ -10,7 +10,9 @@
           {% when 'artist' %}
           
               {% if coll.metafields.custom.alumni_status == false or coll.metafields.custom.alumni_status == blank %}
-                {% render 'artist-card', data: coll %}
+                {% if coll.metafields.custom.show_on_homepage == true or coll.metafields.custom.show_on_homepage == blank %}
+                  {% render 'artist-card', data: coll %}
+                {% endif %}
               {% endif %}
             
 
