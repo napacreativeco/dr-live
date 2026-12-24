@@ -719,6 +719,9 @@ section.section header.section--header a.view-more:hover {
     section.section header.section--header {
         padding: 30px var(--side-padding) 30px var(--side-padding)
     }
+    section.section header.section--header h2.title {
+        line-height: 0.9;
+    }
 }
 
 @-webkit-keyframes popUp {
